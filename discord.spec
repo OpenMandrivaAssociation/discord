@@ -5,7 +5,7 @@
 %global __provides_exclude_from %{_libdir}/discord/.*\\.s
 
 Name:           discord
-Version:        1.0.173
+Version:        1.0.174
 Release:        1
 Summary:        All-in-one voice and text chat for gamers
 
